@@ -1,3 +1,10 @@
-ignoredBuiltDependencies:
-  - sharp
-  - unrs-resolver
+allowBuilds:
+  esbuild: true
+  sharp: false
+  unrs-resolver: false
+  workerd: true
+  msw: false
+minimumReleaseAgeExclude:
+  - '@cloudflare/workers-utils@0.64.0'
+  - miniflare@5.20261208.0
+  - wrangler@4.173.0
